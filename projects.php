@@ -1,0 +1,3 @@
+<?php
+include("P.html");
+?>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="beauty.css">
+</head>
+<body>
+    <h1 class="head">Registration Form</h1>
+    <h4 class="head">DR.BC ROY POLYTECHNIC</h4>
+    <p class="head" style="font-weight: bold;">Thank You! For Submitting The Form</p>
+
+    <form  class="styler" action="/Phhp/1.php" method="post">
+        <lable for="name">Name</lable><br>
+        <input type="text" name="username" id="name"><br><br>
+        <label>Password(Given One)</label><br>
+        <input type="password" name="password"><br><br>
+        <lable>College Name</lable><br>
+        <input type="text" name="clgname"><br><br>
+        <lable>Address</lable><br>
+        <input type="text" name="address"><br><br>
+        <lable>Ph.No</lable><br>
+        <input type="text" name="number"><br><br>
+        <lable>Pincode</lable><br>
+        <input type="text" name="pin"><br><br>
+        <p><h3>CHOOSE YOUR CLASS FOR ADMISSION:-</h3></p>
+        <label>
+        <input type="radio" name="class">X</label>
+        <br>
+        <label>
+        <input type="radio" name="class">XI<br>
+        </label>
+        <label>
+        <input type="radio" name="class">XII<br>
+        </label>
+
+        <p><h3>Choose Any Five Subjects From Below</h3></p>
+        <label>
+        <input type="checkbox" name="subjects[]">Physics<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]">Chemistry<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]">Math<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]">Computer Science<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]">English<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]">Philosophy<br>
+        </label>   
+        <label>
+        <input type="checkbox" name="subjects[]">Mechanical<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]">Electrical<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]" style="text-align: center;">Music<br>
+        </label>
+        <label>
+        <input type="checkbox" name="subjects[]" style="text-align: center;">Dance<br>
+        </label>
+        <p><h3>Select Your City</h3></p>
+        <select name="city">
+            <option value="New Delhi">New Delhi</option>
+            <option value="Kolkata">Kolkata</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Ahmedabad">Ahmedabad</option>
+            <option value="Bhubeneshwar">Bhubeneshwar</option>
+            <option value="Gurgaon">Gurgaon</option>
+        </select>
+        <br><br>
+        <textarea type="feedback" name="Feed" value="Feedback" rows="3">Feedback</textarea>
+        <br><br>
+        <input type="submit" name="submit" style="font-family: arial; font-weight: bold;">
+    </form>
+</body>
+</html>

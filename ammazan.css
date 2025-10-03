@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(238, 238, 14);
+}
+.des{
+    height: 50px;  
+    padding: 10px;
+    background-color: rgb(19, 18, 18);
+    border: 10px solid rgb(255, 255, 255);
+}
+.des2{
+    color: chocolate;
+    font-weight: lighter;
+    font-size: large;
+}
+.des3{
+    padding: 170px;
+    color: rgb(255, 255, 255);
+}
+.des4{
+    padding: 172px;
+    color: rgb(255, 255, 255);
+}
+.des5{
+    padding: 172px;
+    color: rgb(255, 255, 255);
+}
+.des6{
+    padding: 165px;
+    color: rgb(255, 255, 255);
+}
+button{
+    background-color: orange;
+}
+h1{
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px;
+    height: 40px;
+    width: 500px;
+    margin-left: 600px;
+}
